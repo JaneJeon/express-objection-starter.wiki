@@ -24,3 +24,5 @@ That works great, except you run into a couple of problems as your project scale
 ## Formatting
 
 - jsonschema/yaml/etc
+
+TODO: aws
