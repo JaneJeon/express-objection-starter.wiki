@@ -18,4 +18,9 @@ That works great, except you run into a couple of problems as your project scale
 
 - nodemon/jest/pm2/heroku
 - env yaml files
-- env/argv (and format)
+- env/argv
+- schema/relations/acl
+
+## Formatting
+
+- jsonschema/yaml/etc
